@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Library Seat System</title>
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+}
+.seat {
+  width: 80px;
+  height: 50px;
+  margin: 10px;
+  background-color: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Library Seat Availability</h1>
+
+<button class="seat" onclick="bookSeat(this)">Seat 1</button>
+<button class="seat" onclick="bookSeat(this)">Seat 2</button>
+<button class="seat" onclick="bookSeat(this)">Seat 3</button>
+<button class="seat" onclick="bookSeat(this)">Seat 4</button>
+<button class="seat" onclick="bookSeat(this)">Seat 5</button>
+
+<script>
+function bookSeat(btn) {
+  btn.style.backgroundColor = "red";
+  btn.innerHTML = "Booked";
+}
+</script>
+
+</body>
+</html>
